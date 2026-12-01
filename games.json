@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T02:31:45.356Z",
- "count": 780,
+ "updated": "2026-12-01T09:48:02.524Z",
+ "count": 782,
  "games": [
   {
    "date": "2026-09-22",
@@ -3393,6 +3393,24 @@
    "away": "広島",
    "arena": "長崎県 | ハピアリ",
    "time": "17:05",
+   "score": null
+  },
+  {
+   "date": "2027-01-16",
+   "id": "508102",
+   "home": "B.LEAGUE U18 JADE",
+   "away": "B.LEAGUE U18 HELIOS",
+   "arena": "愛知県 | IGアリ",
+   "time": "",
+   "score": null
+  },
+  {
+   "date": "2027-01-17",
+   "id": "508103",
+   "home": "B.BLACK",
+   "away": "B.WHITE",
+   "arena": "愛知県 | IGアリ",
+   "time": "",
    "score": null
   },
   {
