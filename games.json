@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T10:34:40.259Z",
- "count": 782,
+ "updated": "2026-12-05T02:50:24.593Z",
+ "count": 787,
  "games": [
   {
    "date": "2026-09-22",
@@ -3393,6 +3393,51 @@
    "away": "広島",
    "arena": "長崎県 | ハピアリ",
    "time": "17:05",
+   "score": null
+  },
+  {
+   "date": "2027-01-15",
+   "id": "508094",
+   "home": "B.ONE/B.NEXT SELECTE",
+   "away": "B.ONE/B.NEXT SELECTE",
+   "arena": "愛知県 | IGアリ",
+   "time": "",
+   "score": null
+  },
+  {
+   "date": "2027-01-15",
+   "id": "508095",
+   "home": "RISING STARS",
+   "away": "ASIA ALL-STARS",
+   "arena": "愛知県 | IGアリ",
+   "time": "",
+   "score": null
+  },
+  {
+   "date": "2027-01-15",
+   "id": "508096",
+   "home": "TOKAI-KANSAI UNITED",
+   "away": "未定",
+   "arena": "愛知県 | IGアリ",
+   "time": "",
+   "score": null
+  },
+  {
+   "date": "2027-01-15",
+   "id": "508097",
+   "home": "未定",
+   "away": "未定",
+   "arena": "愛知県 | IGアリ",
+   "time": "",
+   "score": null
+  },
+  {
+   "date": "2027-01-15",
+   "id": "508098",
+   "home": "未定",
+   "away": "未定",
+   "arena": "愛知県 | IGアリ",
+   "time": "",
    "score": null
   },
   {
